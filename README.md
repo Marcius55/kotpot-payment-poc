@@ -47,7 +47,9 @@ npm run dev
 Keep this terminal running.
 4. Start Stripe webhooks
 In terminal 2:
+
 stripe login --interactive
+
 stripe listen --events checkout.session.completed,checkout.session.async_payment_succeeded,checkout.session.async_payment_failed --forward-to localhost:3000/api/stripe/webhook
 Stripe will display a webhook secret beginning with whsec_. Add it to apps/api/.env:
 STRIPE_WEBHOOK_SECRET=whsec_your_own_secret
@@ -66,3 +68,4 @@ CVC: Any three digits
 6. Make a new test payment.
 7. Test Simulate session +24 h and release.
 Refund and release require separate payments because they are alternative outcomes.
+
