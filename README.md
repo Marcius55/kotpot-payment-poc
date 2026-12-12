@@ -12,11 +12,6 @@ test mode. No real money is used.
 - After the session, Kotpot can transfer the payment to the host.
 - Repeated requests do not create duplicate refunds or transfers.
 
-```text
-Guest -> Stripe Checkout -> signed webhook -> payment marked paid
-                                             |
-                          refund guest OR transfer to verified host
-```
 
 This POC uses Vue, Node/Express, SQLite and Stripe. It has one mock session,
 guest and host. The `+24 h` release button simulates a future scheduled job.
