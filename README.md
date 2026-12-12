@@ -16,10 +16,29 @@ test mode. No real money is used.
 This POC uses Vue, Node/Express, SQLite and Stripe. It has one mock session,
 guest and host. The `+24 h` release button simulates a future scheduled job.
 
+
+
 ## Run locally on another computer
 
 Requirements: Node.js 24, npm, Stripe CLI, and a Stripe test account with
 Connect enabled.
+
+1. Create or sign in to a Stripe account.
+2. Switch to test mode/sandbox mode.
+3. Enable Stripe Connect in the Stripe Dashboard.
+4. Copy apps/api/.env.example to apps/api/.env:
+Copy-Item apps/api/.env.example apps/api/.env
+5. Find your Stripe test secret key. It begins with sk_test_.
+6. Add it to apps/api/.env:
+STRIPE_SECRET_KEY=sk_test_your_own_key
+7. Install the Stripe CLI and log in:
+stripe login --interactive
+8. Start webhook forwarding:
+stripe listen --events checkout.session.completed,checkout.session.async_payment_succeeded,checkout.session.async_payment_failed --forward-to localhost:3000/api/stripe/webhook
+9. Stripe will display a webhook secret beginning with whsec_. Add it to apps/api/.env:
+STRIPE_WEBHOOK_SECRET=whsec_your_own_secret
+10. Start or restart the project:
+npm run dev
 
 ### 1. Download and install
 
