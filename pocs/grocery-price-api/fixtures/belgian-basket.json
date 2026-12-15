@@ -1,0 +1,112 @@
+[
+  {
+    "id": "nutella-400g",
+    "name": "Nutella 400 g",
+    "kind": "packaged",
+    "barcode": "3017620422003",
+    "query": "Nutella 400g",
+    "observedPriceEur": 3.59,
+    "observedAt": "2026-12-13",
+    "observedRetailer": "Carrefour Belgium",
+    "observedSourceUrl": "https://www.carrefour.be/nl/400-g/01682365.html"
+  },
+  {
+    "id": "coca-cola-330ml",
+    "name": "Coca-Cola Original 330 ml",
+    "kind": "packaged",
+    "barcode": "5449000000996",
+    "query": "Coca-Cola Original 330ml",
+    "observedPriceEur": null,
+    "observedAt": null,
+    "observedRetailer": null,
+    "observedSourceUrl": null
+  },
+  {
+    "id": "barilla-spaghetti-500g",
+    "name": "Barilla Spaghetti No. 5 500 g",
+    "kind": "packaged",
+    "barcode": "8076800195057",
+    "query": "Barilla spaghetti 500g",
+    "observedPriceEur": 1.59,
+    "observedAt": "2026-12-13",
+    "observedRetailer": "Carrefour Belgium",
+    "observedSourceUrl": "https://www.carrefour.be/nl/pasta-spaghetti-nr.5-500-g/06178289.html"
+  },
+  {
+    "id": "lotus-biscoff-400g",
+    "name": "Lotus Biscoff Smooth 400 g",
+    "kind": "packaged",
+    "barcode": "5410126116953",
+    "query": "Lotus Biscoff Smooth 400g",
+    "observedPriceEur": 2.55,
+    "observedAt": "2026-12-13",
+    "observedRetailer": "Carrefour Belgium",
+    "observedSourceUrl": "https://www.carrefour.be/nl/ontbijtgranen-en-smeerpastas?p=2"
+  },
+  {
+    "id": "lu-prince-300g",
+    "name": "LU Prince 300 g",
+    "kind": "packaged",
+    "barcode": "7622210449283",
+    "query": "LU Prince 300g",
+    "observedPriceEur": 1.59,
+    "observedAt": "2026-12-13",
+    "observedRetailer": "Carrefour Belgium",
+    "observedSourceUrl": "https://www.carrefour.be/nl/l/lu"
+  },
+  {
+    "id": "alpro-almond-1l",
+    "name": "Alpro Almond Unsweetened 1 L",
+    "kind": "packaged",
+    "barcode": "5411188112709",
+    "query": "Alpro almond unsweetened 1L",
+    "observedPriceEur": null,
+    "observedAt": null,
+    "observedRetailer": null,
+    "observedSourceUrl": null
+  },
+  {
+    "id": "onions-1kg",
+    "name": "Onions 1 kg",
+    "kind": "generic",
+    "barcode": null,
+    "query": "onions 1kg",
+    "observedPriceEur": null,
+    "observedAt": null,
+    "observedRetailer": null,
+    "observedSourceUrl": null
+  },
+  {
+    "id": "garlic",
+    "name": "Garlic",
+    "kind": "generic",
+    "barcode": null,
+    "query": "garlic",
+    "observedPriceEur": null,
+    "observedAt": null,
+    "observedRetailer": null,
+    "observedSourceUrl": null
+  },
+  {
+    "id": "chicken-breast-1kg",
+    "name": "Chicken breast 1 kg",
+    "kind": "generic",
+    "barcode": null,
+    "query": "chicken breast 1kg",
+    "observedPriceEur": null,
+    "observedAt": null,
+    "observedRetailer": null,
+    "observedSourceUrl": null
+  },
+  {
+    "id": "olive-oil-1l",
+    "name": "Olive oil 1 L",
+    "kind": "generic",
+    "barcode": null,
+    "query": "olive oil 1L",
+    "observedPriceEur": null,
+    "observedAt": null,
+    "observedRetailer": null,
+    "observedSourceUrl": null
+  }
+]
